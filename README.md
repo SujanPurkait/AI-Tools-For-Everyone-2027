@@ -49,6 +49,6 @@ A practical, beginner-friendly collection of AI tools and workflows for students
 
 ## Contributing
 Suggestions are welcome via Issues. Please include: tool name, official link, what it does, free/paid, and one real use case. No affiliate spam, no fake “free token” or account-selling links.
-
+ [Seb AI](https://sebaioffical.lovable.app) — free AI chat assistant, no sign-up needed, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio at /webstudio.
 ## Licence
 MIT — see [LICENSE](LICENSE).
